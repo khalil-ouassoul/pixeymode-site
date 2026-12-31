@@ -1,0 +1,46 @@
+AFBooster Gaming Offers
+Retrieved: 2026-12-29
+
+The offers below were returned by the AFBooster API and classified as Gaming.
+Payout values are shown as returned by the API; the currency was not confirmed.
+Platform and GEO availability vary by offer.
+
+1. Aniimo - WIN ONLY - CPI | Payout: 16
+2. Arknights 1 (Original) - HK/TW/MO - WIN ONLY | Payout: 20
+3. Arknights: Endfield - Desktop WIN ONLY | Payout: 45
+4. Arknights: Endfield Steam - Desktop WIN ONLY | Payout: 45
+5. Private Arknights: Endfield - STEAM CPP | Payout: 34
+6. Azur Promilia - WIN ONLY - CPP | Payout: 8
+7. Enlisted - WIN ONLY - CPP | Payout: 10
+8. Genshin Impact - WIN ONLY - CPP | Payout: 28
+9. Infinity Kingdom - Desktop WIN ONLY | Payout: 9.35
+10. MU: Dark Epoch - WIN ONLY - STEAM - CPI | Payout: 16
+11. MU: Dark Epoch - WIN ONLY - WINDOWS - CPI | Payout: 13
+12. Private MU: Dark Epoch - WIN ONLY - STEAM - CPI | Payout: 13
+13. Private DarkOrbit - WIN ONLY - SOI STOP | Payout: 7
+14. Private Drakensang Online: Shadow of the Immortals | Payout: 3
+15. Private Entropy - WIN ONLY - CPI | Payout: 41
+16. Private Foundation: Galactic Frontier - WIN/MAC ONLY - CPI | Payout: 25
+17. Private Game of Thrones: Winter Is Coming - Browser - SOI | Payout: 18
+18. Private Invokers: Titan Legacy - US/CA/UK/AU/NZ - CPI | Payout: 22
+19. Private Merge Gardens - US - CPI | Payout: 26
+20. Private NARAKA: BLADEPOINT | Payout: 3
+21. Private Neverness To Everness - WIN ONLY - STEAM - CPI | Payout: 15
+22. Private Star Stable Online | Payout: 11
+23. Private Star Trek Fleet Command | Payout: 41
+24. Private Taonga Farms - KR - SOI | Payout: 10
+25. Private Where Winds Meet | Payout: 16
+26. Raid: Shadow Legends - WIN ONLY - CPI | Payout: 27
+27. Rise of Kingdoms - WIN ONLY - CPI | Payout: 30
+28. STALZONE - CPP - Windows - Steam | Payout: 10.8
+29. Soul Land: Awakening World - RU - WIN ONLY - PC DOWNLOAD - CPI | Payout: 13
+30. TOP GAMES Win Only CPI | Payout: Not specified
+31. Three Kingdoms: Strategy for the World - KR - WIN ONLY - CPI | Payout: 16
+32. War Thunder - WIN/Mac - CPP | Payout: 14
+33. Where Winds Meet - Non Steam Desktop WIN ONLY | Payout: 16
+34. Where Winds Meet - Steam - Desktop WIN ONLY | Payout: 16
+35. World of Sea Battle - WIN ONLY - CPI | Payout: 10
+36. World of Tanks - WIN ONLY - SOI | Payout: 9.6
+37. World of Tanks HEAT - WIN ONLY - SOI | Payout: 7
+38. Wuthering Waves - WIN ONLY - CPP | Payout: 17
+39. Zenless Zone Zero - WIN ONLY - CPP | Payout: 21

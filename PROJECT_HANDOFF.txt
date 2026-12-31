@@ -1,0 +1,76 @@
+PIXEYMODE SITE - PROJECT HANDOFF
+Prepared: 2026-12-30
+Workspace: C:\Users\Khalil\Desktop\pixeymode-site
+
+PURPOSE AND USER PREFERENCES
+- Pixeymode is a gaming/guides/gear site being prepared for affiliate content.
+- The user prefers Moroccan Darija for conversation. Site copy is currently in English.
+- The current goal is to settle the template, then add real articles one by one.
+- Keep article claims honest: do not present an official-source overview as a hands-on review.
+
+CURRENT SITE STATE
+- Static HTML/CSS/JavaScript site; README says it is hosted on Cloudflare Pages.
+- Open index.html locally to preview the site. No build system or automated test suite is configured.
+- The horizontal logo image images/logo_h.webp is used in the header and footer.
+- css/style.css is minified into one line, as requested. Desktop and mobile logo dimensions are set there.
+- css/article.css contains the article page styles and is also minified to one line.
+- The first article is articles/arknights-endfield-preview.html.
+- README.txt documents the current prototype and temporary homepage cards.
+
+HOMEPAGE ARTICLE LISTING - TEMPORARY TEST
+- index.html has a "LATEST ARTICLES" section at #guides, before the Deals section.
+- To preview a three-column article grid, the same Arknights: Endfield card is currently repeated three times.
+- The section text explicitly says these repeated cards are temporary layout previews.
+- All three cards link to the same article. Replace the duplicates with distinct real articles before launch.
+- The article filter buttons were removed while there is only one unique article; search still works on the cards.
+
+FIRST ARTICLE
+- Topic/title: "Arknights: Endfield — What to Know About Talos-II".
+- This is a short official-source overview, not a firsthand review.
+- It covers official descriptions of exploration on Talos-II, regional development in Gypsosia, Habsites/supply planning, and Rhodes Island.
+- It links to the official gameplay and lore sections and states that system requirements/performance were not independently verified.
+- Official source: https://endfield.gryphline.com/en-us
+- Current article CTA links directly to the official game site, NOT to an affiliate/tracking URL.
+- The article explicitly discloses that the current CTA is not an affiliate link.
+
+AFBOOSTER / AFFILIATE STATUS
+- CONNECT OFFERS AFBOOSTER/script.py connects to https://api.afbooster.com/v1/offers and uses Google Gemini to generate a prelander.
+- The script.py file contains hard-coded AFBooster and Gemini credentials. Do not copy credentials into this report, another model, or source control.
+- The credentials were identified during inspection and should be treated as exposed: revoke/rotate both, then move replacements to environment variables or a secure secret store.
+- The script was not run. The offers endpoint was queried once with a read-only GET because the user asked for the list; Gemini was not called.
+- afbooster-game-offers.txt contains 39 gaming offers retrieved on 2026-12-29. The payout currency was not confirmed; platform and GEO restrictions vary.
+- Selected offer: Arknights: Endfield Desktop, payout shown as 45. The AFBooster listing says Windows-only and requires a prelander. The payout is not guaranteed revenue.
+- Full campaign terms, allowed GEOs/promotional methods, tracking URL, and conversion requirements still need to be verified before adding an affiliate link.
+
+GAME IMAGE / CREATIVE STATUS
+- No Arknights: Endfield image has been added yet.
+- User chose to use an approved/licensed creative from AFBooster or the publisher, but has not provided the image file or path.
+- Do not download/rehost official game artwork unless permission/licensing is clear. Wait for the approved creative or use an original generic gaming visual clearly not presented as game footage.
+
+FILES OF INTEREST
+- index.html - homepage, navigation, temporary three-card article grid.
+- css/style.css - site-wide styling; one-line/minified.
+- css/article.css - article and editorial-card styles; one-line/minified.
+- articles/arknights-endfield-preview.html - first article.
+- js/main.js - homepage menu, search, filters, and year behavior.
+- images/logo_h.webp - horizontal logo used by the site.
+- afbooster-game-offers.txt - retrieved gaming-offer list.
+- CONNECT OFFERS AFBOOSTER/script.py - API/Gemini script; contains hard-coded credentials.
+- CONNECT OFFERS AFBOOSTER/prelander_suggestion.md - existing file in the affiliate folder; inspect before using.
+- README.txt - current static-site notes.
+
+VERIFICATION ALREADY PERFORMED
+- Browser-tested article navigation from the homepage card.
+- Tested homepage layout at desktop and mobile widths (including 1440px and 390px); no horizontal overflow.
+- Confirmed the temporary cards form three columns on desktop and stack on mobile.
+- Confirmed homepage search still finds the article cards.
+- Confirmed mobile navigation opens and closes on the article page.
+- No automated build/test command is available in the project.
+
+RECOMMENDED NEXT STEPS
+1. Replace the three temporary duplicate homepage cards with unique published articles before launch.
+2. Add the approved Arknights: Endfield creative after the user supplies it.
+3. Rotate the exposed AFBooster and Gemini credentials before any further API or script use.
+4. Verify the fresh campaign terms, GEO, prelander rules, tracking URL, and conversion event.
+5. Add a tracked affiliate CTA only after verification, with a clear disclosure near the link.
+6. Re-check the article and homepage in desktop/mobile browser previews after those changes.
